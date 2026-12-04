@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Vishnu Athreya’s electrical engineering resume for Summer 2027 internships.">
+  <title>Vishnu Athreya · Resume</title>
+  <style>
+    :root { color-scheme: light; background: #f4f3ed; color: #142f29; font: 16px/1.5 Arial, Helvetica, sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    .tools, main { max-width: 56rem; margin: 0 auto; }
+    .tools { display: flex; align-items: center; flex-wrap: wrap; justify-content: space-between; gap: .75rem; padding: 1rem clamp(1rem, 5vw, 3rem); font-size: .875rem; }
+    main { padding: clamp(1.25rem, 5vw, 3rem); background: #fffef9; border: 1px solid #d4dbd2; margin-bottom: 2rem; }
+    a { color: #186149; text-underline-offset: .2em; }
+    button { font: inherit; border: 1px solid #186149; border-radius: .25rem; color: #186149; background: #fffef9; padding: .45rem .75rem; cursor: pointer; }
+    a:focus-visible, button:focus-visible { outline: 2px solid #a46822; outline-offset: 3px; }
+    h1, h2, h3, p, ul { margin: 0; }
+    h1 { font-size: clamp(2rem, 6vw, 3rem); line-height: 1.1; }
+    h2 { font-size: .9rem; text-transform: uppercase; letter-spacing: .07em; border-bottom: 1px solid #d4dbd2; margin: 1.4rem 0 .6rem; padding-bottom: .25rem; }
+    h3 { font-size: 1rem; }
+    .contact, .profile, article + article { margin-top: .75rem; }
+    article header { display: flex; justify-content: space-between; align-items: baseline; column-gap: 1rem; flex-wrap: wrap; }
+    article header span, .role { color: #43544a; font-size: .9em; }
+    .role { font-weight: 600; }
+    ul { padding-left: 1.25em; }
+    article ul { margin-top: .25em; }
+    @page { size: letter; margin: .55in; }
+    @media print {
+      :root { background: white; color: black; font-size: 9.5pt; line-height: 1.22; }
+      .tools { display: none; }
+      main { max-width: none; padding: 0; margin: 0; border: 0; }
+      h1 { font-size: 23pt; }
+      h2 { break-after: avoid; margin: .75rem 0 .35rem; }
+      h3 { font-size: 10pt; }
+      article { break-inside: avoid; }
+      a { color: black; }
+      .contact, .profile, article + article { margin-top: .45rem; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="tools" aria-label="Resume actions">
+    <a href="index.html#home">← Back to portfolio</a>
+    <button type="button" id="print-resume" hidden>Print or save as PDF</button>
+  </nav>
+  <main>
+    <header>
+      <h1>Vishnu N. Athreya</h1>
+      <p class="contact"><a href="mailto:athreya3@msu.edu">athreya3@msu.edu</a> · <a href="https://www.linkedin.com/in/vishnuathreya/">LinkedIn</a></p>
+      <p class="profile">Electrical engineering student at Michigan State University with industry experience in automotive electronics, functional safety, and manufacturing automation. Seeking a Summer 2027 electrical engineering internship in hardware design, embedded systems, semiconductor technology, or PCB development.</p>
+    </header>
+    <section>
+      <h2>Education</h2>
+      <article>
+        <header><h3>Michigan State University · B.S. Electrical Engineering</h3><span>Expected May 2028</span></header>
+        <p>GPA 3.7 · Digital Systems &amp; IoT, Smart Devices · Business minor</p>
+        <p><strong>Coursework</strong> · Digital Logic, Microcontrollers, DC/AC Circuit Analysis, Electronic Circuits, Electromagnetism</p>
+      </article>
+    </section>
+    <section>
+      <h2>Technical skills</h2>
+      <p><strong>Programming &amp; HDL</strong> · Verilog, Python, C/C++, MATLAB, ARM Assembly</p>
+      <p><strong>Digital &amp; circuit design</strong> · Vivado, FPGA, KiCad, Altium, LTspice, PSpice, PCB layout</p>
+      <p><strong>Engineering tools</strong> · Ansys Medini Analyze, Polarion, Copilot Studio, Docker, OpenVINO, SQLite</p>
+    </section>
+    <section>
+      <h2>Engineering experience</h2>
+<article>
+  <header><h3>Stoneridge Electronics · Novi, MI</h3><span>May 2026 – present</span></header>
+  <p class="role">Functional Safety Engineer (Part-Time) · Previously Engineering Intern</p>
+  <ul>
+    <li>Support functional safety engineering for an undisclosed pre-release automotive electronics product.</li>
+    <li>Modeled an automotive camera-monitor system in Ansys Medini Analyze and developed ISO 26262 item definitions, hazard analysis and risk assessment (HARA), and safety goals.</li>
+    <li>Developed and reviewed 317 hardware and software safety requirements across six functional domains, defining allocation, interfaces, timing, and verification criteria.</li>
+    <li>Assessed customer-requested changes across hardware, software, system behavior, and verification using requirements history and Jira records.</li>
+    <li>Proposed bidirectional Polarion and Medini integration to synchronize requirements and safety analyses.</li>
+    <li>Built and published a Copilot Studio compliance tool that cut standards comparison time by 83% and manual searches by 75%.</li>
+  </ul>
+</article>
+<article>
+  <header><h3>TriMas Packaging · New Albany, OH</h3><span>Jun – Aug 2025</span></header>
+  <p class="role">Manufacturing Automation Intern</p>
+  <ul>
+    <li>Cut net rejects by 50% by diagnosing false suction rejects, standardizing test-station travel, and updating HMI/PLC logic using station data and part-quality tests.</li>
+    <li>Analyzed two months of OEE data across three shifts to identify reject anomalies and supported root-cause analysis and machine adjustments for new product trials.</li>
+    <li>Reduced training documentation by 80% across four production lines and 12 machines by rebuilding SOPs and onboarding guides using Lean/Kaizen.</li>
+  </ul>
+</article>
+    </section>
+    <section>
+      <h2>Engineering projects</h2>
+<article>
+  <header><h3>Digital Hardware Design · 8-bit FPGA ALU &amp; 12-bit Cash Register Controller</h3></header>
+  
+  <ul>
+    <li>Implemented an 8-bit Verilog ALU on an FPGA using modular bit slices and ripple carry. Mapped switches and LEDs to validate operation on the board.</li>
+    <li>Verified all eight ALU operations in Vivado simulation, resolved module-port elaboration errors, and checked arithmetic outputs against expected results.</li>
+    <li>Designed a 12-bit carry-lookahead adder/subtractor from two 6-bit stages, using two’s-complement arithmetic in an FSM-based cash register controller.</li>
+  </ul>
+</article>
+<article>
+  <header><h3>Autonomous RC Car · Power Distribution PCB</h3><span>Nov 2025 – present</span></header>
+  <p class="role">Electrical Design Lead &amp; Testing Team Member</p>
+  <ul>
+    <li>Led schematic capture, layout, and connector integration for a KiCad 9 power distribution PCB with a Raspberry Pi 5, dual L298N drivers, and a VL53L1X LiDAR sensor for four-motor differential steering.</li>
+    <li>Joined separate motor and logic grounds at a single-point net tie, added bulk and decoupling capacitors, and routed I²C and motor control lines.</li>
+    <li>Passed design rule checks and generated Gerbers, with edge-clearance and mounting-hole checks for chassis fit.</li>
+  </ul>
+</article>
+<article>
+  <header><h3>JARVIS · GPU-Accelerated Private AI Assistant</h3><span>Nov 2026 – present</span></header>
+  
+  <ul>
+    <li>Ran Qwen3 8B INT4 locally through Docker and OpenVINO on Intel Arc 140V. In a single-prompt benchmark, first-token latency fell by 83%, from 1.981 s to 0.344 s.</li>
+    <li>Integrated FermiVault, SQLite, and Model Context Protocol (MCP) for cross-session memory. Verified context retrieval across seven live acceptance scenarios.</li>
+    <li>Built isolated code execution and hands-free voice with MCP, NVIDIA Parakeet, and Piper. Independently verified eight generated regression cases and recorded 89 passing tests in the Windows voice release run.</li>
+  </ul>
+</article>
+    </section>
+  </main>
+  <script>
+    const printButton = document.getElementById('print-resume');
+    printButton.addEventListener('click', () => window.print());
+    printButton.hidden = false;
+  </script>
+</body>
+</html>
